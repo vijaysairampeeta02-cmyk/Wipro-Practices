@@ -1,0 +1,22 @@
+﻿@model List<EcommerceMVC.Models.CartItem>
+<h2>Your Cart</h2>
+<table border="1" cellpadding="10">
+    <tr><th>Product</th><th>Quantity</th><th>Price</th><th>Total</th><th>Actions</th></tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Product.Name</td>
+            <td>
+                <form method="post" action="/Cart/UpdateQuantity">
+                    <input type="hidden" name="id" value="@item.Product.Id" />
+                    <input type="number" name="qty" value="@item.Quantity" min="1" />
+                    <button type="submit">Update</button>
+                </form>
+            </td>
+            <td>@item.Product.Price</td>
+            <td>@(item.Product.Price* item.Quantity)</td>
+            <td><a href="/Cart/Delete/@item.Product.Id">Delete</a></td>
+        </tr>
+    }
+</table>
+<a href="/Cart/Billing"><button>Place Order</button></a>

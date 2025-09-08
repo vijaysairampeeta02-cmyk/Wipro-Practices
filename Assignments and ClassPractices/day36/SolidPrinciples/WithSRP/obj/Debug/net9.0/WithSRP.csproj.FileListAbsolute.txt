@@ -1,0 +1,14 @@
+C:\Users\PC\Documents\SolidPrinciples\withsrp\bin\Debug\net9.0\WithSRP.exe
+C:\Users\PC\Documents\SolidPrinciples\withsrp\bin\Debug\net9.0\WithSRP.deps.json
+C:\Users\PC\Documents\SolidPrinciples\withsrp\bin\Debug\net9.0\WithSRP.runtimeconfig.json
+C:\Users\PC\Documents\SolidPrinciples\withsrp\bin\Debug\net9.0\WithSRP.dll
+C:\Users\PC\Documents\SolidPrinciples\withsrp\bin\Debug\net9.0\WithSRP.pdb
+C:\Users\PC\Documents\SolidPrinciples\withsrp\obj\Debug\net9.0\WithSRP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\SolidPrinciples\withsrp\obj\Debug\net9.0\WithSRP.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\SolidPrinciples\withsrp\obj\Debug\net9.0\WithSRP.AssemblyInfo.cs
+C:\Users\PC\Documents\SolidPrinciples\withsrp\obj\Debug\net9.0\WithSRP.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\SolidPrinciples\withsrp\obj\Debug\net9.0\WithSRP.dll
+C:\Users\PC\Documents\SolidPrinciples\withsrp\obj\Debug\net9.0\refint\WithSRP.dll
+C:\Users\PC\Documents\SolidPrinciples\withsrp\obj\Debug\net9.0\WithSRP.pdb
+C:\Users\PC\Documents\SolidPrinciples\withsrp\obj\Debug\net9.0\WithSRP.genruntimeconfig.cache
+C:\Users\PC\Documents\SolidPrinciples\withsrp\obj\Debug\net9.0\ref\WithSRP.dll

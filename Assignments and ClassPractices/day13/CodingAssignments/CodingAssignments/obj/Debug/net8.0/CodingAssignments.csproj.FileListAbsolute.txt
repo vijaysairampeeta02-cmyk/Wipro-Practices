@@ -1,0 +1,14 @@
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\bin\Debug\net8.0\CodingAssignments.exe
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\bin\Debug\net8.0\CodingAssignments.deps.json
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\bin\Debug\net8.0\CodingAssignments.runtimeconfig.json
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\bin\Debug\net8.0\CodingAssignments.dll
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\bin\Debug\net8.0\CodingAssignments.pdb
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\obj\Debug\net8.0\CodingAssignments.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\obj\Debug\net8.0\CodingAssignments.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\obj\Debug\net8.0\CodingAssignments.AssemblyInfo.cs
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\obj\Debug\net8.0\CodingAssignments.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\obj\Debug\net8.0\CodingAssignments.dll
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\obj\Debug\net8.0\refint\CodingAssignments.dll
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\obj\Debug\net8.0\CodingAssignments.pdb
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\obj\Debug\net8.0\CodingAssignments.genruntimeconfig.cache
+C:\Users\PC\source\repos\CodingAssignments\CodingAssignments\obj\Debug\net8.0\ref\CodingAssignments.dll

@@ -1,0 +1,7 @@
+C:\Users\PC\source\repos\SecureApp\SecureApp\bin\Debug\SecureApp.exe.config
+C:\Users\PC\source\repos\SecureApp\SecureApp\bin\Debug\SecureApp.exe
+C:\Users\PC\source\repos\SecureApp\SecureApp\bin\Debug\SecureApp.pdb
+C:\Users\PC\source\repos\SecureApp\SecureApp\obj\Debug\SecureApp.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\SecureApp\SecureApp\obj\Debug\SecureApp.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\SecureApp\SecureApp\obj\Debug\SecureApp.exe
+C:\Users\PC\source\repos\SecureApp\SecureApp\obj\Debug\SecureApp.pdb

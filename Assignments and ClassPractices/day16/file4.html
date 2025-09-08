@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Devara Kadha</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    textarea {
+      width: 100%;
+      height: 200px;
+      font-family: monospace;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    #preview {
+      white-space: pre-wrap;
+      background: #880a0a;
+      padding: 15px;
+      border-radius: 8px;
+      border: 1px solid #6341c0;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Devara Kadha</h2>
+
+  <textarea id="scriptInput" placeholder="The plot of the Telugu film Devara: Part 1 revolves around Devara (Jr. NTR), a powerful and initially feared figure from a coastal region, and the repercussions of his choices on his village and his son, Vara (also played by Jr. NTR)"></textarea>
+  <br>
+  <button onclick="previewScript()">Preview Script</button>
+
+  <h3>Preview:</h3>
+  <div id="preview"></div>
+
+  <script>
+    function previewScript() {
+      const script = document.getElementById("scriptInput").value;
+      document.getElementById("preview").textContent = script;
+    }
+  </script>
+
+</body>
+</html>

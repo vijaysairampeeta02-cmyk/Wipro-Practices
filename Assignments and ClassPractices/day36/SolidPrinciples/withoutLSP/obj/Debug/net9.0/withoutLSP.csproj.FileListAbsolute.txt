@@ -1,0 +1,14 @@
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\bin\Debug\net9.0\withoutLSP.exe
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\bin\Debug\net9.0\withoutLSP.deps.json
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\bin\Debug\net9.0\withoutLSP.runtimeconfig.json
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\bin\Debug\net9.0\withoutLSP.dll
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\bin\Debug\net9.0\withoutLSP.pdb
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\obj\Debug\net9.0\withoutLSP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\obj\Debug\net9.0\withoutLSP.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\obj\Debug\net9.0\withoutLSP.AssemblyInfo.cs
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\obj\Debug\net9.0\withoutLSP.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\obj\Debug\net9.0\withoutLSP.dll
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\obj\Debug\net9.0\refint\withoutLSP.dll
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\obj\Debug\net9.0\withoutLSP.pdb
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\obj\Debug\net9.0\withoutLSP.genruntimeconfig.cache
+C:\Users\PC\Documents\SolidPrinciples\withoutlsp\obj\Debug\net9.0\ref\withoutLSP.dll

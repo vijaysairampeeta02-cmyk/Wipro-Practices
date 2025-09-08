@@ -1,0 +1,9 @@
+C:\Users\PC\Documents\Authentication_Demo\obj\Debug\net9.0\Authentication_Demo.csproj.AssemblyReference.cache
+C:\Users\PC\Documents\Authentication_Demo\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\PC\Documents\Authentication_Demo\obj\Debug\net9.0\Authentication_Demo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\Authentication_Demo\obj\Debug\net9.0\Authentication_Demo.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\Authentication_Demo\obj\Debug\net9.0\Authentication_Demo.AssemblyInfo.cs
+C:\Users\PC\Documents\Authentication_Demo\obj\Debug\net9.0\Authentication_Demo.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\Authentication_Demo\obj\Debug\net9.0\Authentication_Demo.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\PC\Documents\Authentication_Demo\obj\Debug\net9.0\Authentication_Demo.RazorAssemblyInfo.cache
+C:\Users\PC\Documents\Authentication_Demo\obj\Debug\net9.0\Authentication_Demo.RazorAssemblyInfo.cs

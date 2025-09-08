@@ -1,0 +1,11 @@
+@page
+@model RazorPageApp.Pages.AddItemModel
+
+<h2>Add Item</h2>
+
+<form method="post">
+    <input type="text" asp-for="NewItem" />
+    <input type="submit" value="Add" />
+</form>
+
+<a href="/ItemList">Back to List</a>

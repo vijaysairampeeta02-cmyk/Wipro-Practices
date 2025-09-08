@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\core_razor_recap\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B157C58-1B07-4E1C-ABD2-359C881ABC65}|core_razor_recap\\core_razor_recap.csproj|c:\\users\\pc\\source\\repos\\core_razor_recap\\core_razor_recap\\pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B157C58-1B07-4E1C-ABD2-359C881ABC65}|core_razor_recap\\core_razor_recap.csproj|solutionrelative:core_razor_recap\\pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B157C58-1B07-4E1C-ABD2-359C881ABC65}|core_razor_recap\\core_razor_recap.csproj|c:\\users\\pc\\source\\repos\\core_razor_recap\\core_razor_recap\\pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B157C58-1B07-4E1C-ABD2-359C881ABC65}|core_razor_recap\\core_razor_recap.csproj|solutionrelative:core_razor_recap\\pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\core_razor_recap\\core_razor_recap\\Pages\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "core_razor_recap\\Pages\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\core_razor_recap\\core_razor_recap\\Pages\\Register.cshtml.cs",
+              "RelativeToolTip": "core_razor_recap\\Pages\\Register.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:18:53.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\core_razor_recap\\core_razor_recap\\Pages\\Register.cshtml",
+              "RelativeDocumentMoniker": "core_razor_recap\\Pages\\Register.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\core_razor_recap\\core_razor_recap\\Pages\\Register.cshtml",
+              "RelativeToolTip": "core_razor_recap\\Pages\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T10:13:06.055Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

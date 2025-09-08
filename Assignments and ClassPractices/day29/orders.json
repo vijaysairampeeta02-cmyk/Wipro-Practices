@@ -1,0 +1,1 @@
+{"_id":{"$oid":"68908c2ab123457774eec4ac"},"userId":"vittu123","orderDate":{"$date":"2025-08-04T10:32:10.04Z"},"products":[{"name":"Wireless Mouse","quantity":1,"price":599},{"name":"T-Shirt","quantity":2,"price":299}],"totalCost":1197}

@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mvccore_ajax_demo", "mvccore_ajax_demo.csproj", "{483C6C5E-D3DC-C1B7-94AB-960E48E7CB00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{483C6C5E-D3DC-C1B7-94AB-960E48E7CB00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{483C6C5E-D3DC-C1B7-94AB-960E48E7CB00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{483C6C5E-D3DC-C1B7-94AB-960E48E7CB00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{483C6C5E-D3DC-C1B7-94AB-960E48E7CB00}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {228A0D41-0694-45B8-85DB-DEDE068DAC4D}
+	EndGlobalSection
+EndGlobal

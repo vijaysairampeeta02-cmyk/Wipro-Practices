@@ -1,0 +1,11 @@
+@model YourNamespace.Models.ApplicationUser
+@{
+    ViewData["Title"] = "User Profile";
+}
+<h2>Welcome, User! Here is your profile information.</h2>
+
+<div>
+    <p><strong>Username:</strong> @Model.UserName</p>
+    <p><strong>Email:</strong> @Model.Email</p>
+    <p><strong>Full name:</strong> @Model.FullName</p>
+</div>

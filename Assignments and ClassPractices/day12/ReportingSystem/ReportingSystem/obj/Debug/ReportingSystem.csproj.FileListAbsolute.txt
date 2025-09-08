@@ -1,0 +1,2 @@
+C:\Users\PC\source\repos\ReportingSystem\ReportingSystem\obj\Debug\ReportingSystem.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\ReportingSystem\ReportingSystem\obj\Debug\ReportingSystem.csproj.CoreCompileInputs.cache

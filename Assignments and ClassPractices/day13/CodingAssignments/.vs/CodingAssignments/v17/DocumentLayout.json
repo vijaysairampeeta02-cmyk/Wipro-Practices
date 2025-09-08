@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\design_patterns\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\design_patterns\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\reportingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\reportingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\idependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\idependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\ireportoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\ireportoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\performancereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\performancereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\excelformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\excelformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\pdfformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\pdfformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\ireportformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\reportsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\reportsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|c:\\users\\pc\\source\\repos\\codingassignments\\codingassignments\\solid_principles\\reportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523C1844-DD52-4A21-956C-AE675A63A90F}|CodingAssignments\\CodingAssignments.csproj|solutionrelative:codingassignments\\solid_principles\\reportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\Design_Patterns\\Logger.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\Design_Patterns\\Logger.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\Design_Patterns\\Logger.cs",
+              "RelativeToolTip": "CodingAssignments\\Design_Patterns\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:44:08.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportingService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\ReportingService.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\ReportingService.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\ReportingService.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\ReportingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:43:22.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IDependencies.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\IDependencies.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\IDependencies.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\IDependencies.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\IDependencies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:42:56.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IReportOperations.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\IReportOperations.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\IReportOperations.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\IReportOperations.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\IReportOperations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:42:21.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PerformanceReport.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\PerformanceReport.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\PerformanceReport.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\PerformanceReport.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\PerformanceReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:41:16.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalesReport.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\SalesReport.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\SalesReport.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\SalesReport.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\SalesReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:40:49.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\Program.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\Program.cs",
+              "RelativeToolTip": "CodingAssignments\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:28:26.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Report.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\Report.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\Report.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\Report.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\Report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:40:27.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExcelFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\ExcelFormatter.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\ExcelFormatter.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\ExcelFormatter.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\ExcelFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:40:02.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PdfFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\PdfFormatter.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\PdfFormatter.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\PdfFormatter.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\PdfFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:39:30.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IReportFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\IReportFormatter.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\IReportFormatter.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\IReportFormatter.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\IReportFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:39:01.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReportSaver.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\ReportSaver.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\ReportSaver.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\ReportSaver.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\ReportSaver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:37:52.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReportGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\ReportGenerator.cs",
+              "RelativeDocumentMoniker": "CodingAssignments\\SOLID_Principles\\ReportGenerator.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\CodingAssignments\\CodingAssignments\\SOLID_Principles\\ReportGenerator.cs",
+              "RelativeToolTip": "CodingAssignments\\SOLID_Principles\\ReportGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T12:37:36.507Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

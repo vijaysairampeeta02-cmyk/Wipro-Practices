@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Services\\ReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Services\\ReportService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Services\\ReportSaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Services\\ReportSaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD01D08D-8A12-4B85-9593-C0F4ACE676D2}|ReportingSystem.Tests\\ReportingSystem.Tests.csproj|c:\\users\\pc\\source\\repos\\reportingsystem\\reportingsystem.tests\\reportservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD01D08D-8A12-4B85-9593-C0F4ACE676D2}|ReportingSystem.Tests\\ReportingSystem.Tests.csproj|solutionrelative:reportingsystem.tests\\reportservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Models\\IReport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Models\\IReport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Services\\ReportGenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Services\\ReportGenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD01D08D-8A12-4B85-9593-C0F4ACE676D2}|ReportingSystem.Tests\\ReportingSystem.Tests.csproj|c:\\users\\pc\\source\\repos\\reportingsystem\\reportingsystem.tests\\reportgeneratortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD01D08D-8A12-4B85-9593-C0F4ACE676D2}|ReportingSystem.Tests\\ReportingSystem.Tests.csproj|solutionrelative:reportingsystem.tests\\reportgeneratortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|c:\\users\\pc\\source\\repos\\reportingsystem\\reportingsystem\\patterns\\pdfdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:reportingsystem\\patterns\\pdfdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|c:\\users\\pc\\source\\repos\\reportingsystem\\reportingsystem\\patterns\\worddocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:reportingsystem\\patterns\\worddocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\Logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Patterns\\Logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Formatters\\IReportFormatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Formatters\\IReportFormatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\DocumentFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Patterns\\DocumentFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\WeatherStation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Patterns\\WeatherStation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\WeatherDisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Patterns\\WeatherDisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Formatters\\ExcelReportFormatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Formatters\\ExcelReportFormatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Formatters\\PDFReportFormatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Formatters\\PDFReportFormatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Models\\Report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E112827D-4D01-4910-962C-5B44351E6563}|ReportingSystem\\ReportingSystem.csproj|solutionrelative:ReportingSystem\\Models\\Report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem.Tests\\ReportServiceTests.cs",
+              "RelativeDocumentMoniker": "ReportingSystem.Tests\\ReportServiceTests.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem.Tests\\ReportServiceTests.cs",
+              "RelativeToolTip": "ReportingSystem.Tests\\ReportServiceTests.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:53:53.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportGeneratorTests.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem.Tests\\ReportGeneratorTests.cs",
+              "RelativeDocumentMoniker": "ReportingSystem.Tests\\ReportGeneratorTests.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem.Tests\\ReportGeneratorTests.cs",
+              "RelativeToolTip": "ReportingSystem.Tests\\ReportGeneratorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:52:35.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Services\\ReportGenerator.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Services\\ReportGenerator.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Services\\ReportGenerator.cs",
+              "RelativeToolTip": "ReportingSystem\\Services\\ReportGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:23:43.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Services\\ReportService.cs",
+              "RelativeToolTip": "ReportingSystem\\Services\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:24:13.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IReport.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Models\\IReport.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Models\\IReport.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Models\\IReport.cs",
+              "RelativeToolTip": "ReportingSystem\\Models\\IReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:22:49.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportSaver.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Services\\ReportSaver.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Services\\ReportSaver.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Services\\ReportSaver.cs",
+              "RelativeToolTip": "ReportingSystem\\Services\\ReportSaver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:23:58.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PDFDocument.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\PDFDocument.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Patterns\\PDFDocument.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\PDFDocument.cs",
+              "RelativeToolTip": "ReportingSystem\\Patterns\\PDFDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:38:09.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WordDocument.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\WordDocument.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Patterns\\WordDocument.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\WordDocument.cs",
+              "RelativeToolTip": "ReportingSystem\\Patterns\\WordDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:38:31.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IReportFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Formatters\\IReportFormatter.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Formatters\\IReportFormatter.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Formatters\\IReportFormatter.cs",
+              "RelativeToolTip": "ReportingSystem\\Formatters\\IReportFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:25:31.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WeatherStation.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\WeatherStation.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Patterns\\WeatherStation.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\WeatherStation.cs",
+              "RelativeToolTip": "ReportingSystem\\Patterns\\WeatherStation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:27:49.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\Logger.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Patterns\\Logger.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\Logger.cs",
+              "RelativeToolTip": "ReportingSystem\\Patterns\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:27:20.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DocumentFactory.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\DocumentFactory.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Patterns\\DocumentFactory.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\DocumentFactory.cs",
+              "RelativeToolTip": "ReportingSystem\\Patterns\\DocumentFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:27:34.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WeatherDisplay.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\WeatherDisplay.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Patterns\\WeatherDisplay.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Patterns\\WeatherDisplay.cs",
+              "RelativeToolTip": "ReportingSystem\\Patterns\\WeatherDisplay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:28:05.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Program.cs",
+              "RelativeToolTip": "ReportingSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T06:54:56.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExcelReportFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Formatters\\ExcelReportFormatter.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Formatters\\ExcelReportFormatter.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Formatters\\ExcelReportFormatter.cs",
+              "RelativeToolTip": "ReportingSystem\\Formatters\\ExcelReportFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:26:34.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PDFReportFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Formatters\\PDFReportFormatter.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Formatters\\PDFReportFormatter.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Formatters\\PDFReportFormatter.cs",
+              "RelativeToolTip": "ReportingSystem\\Formatters\\PDFReportFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:26:21.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Report.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Models\\Report.cs",
+              "RelativeDocumentMoniker": "ReportingSystem\\Models\\Report.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ReportingSystem\\ReportingSystem\\Models\\Report.cs",
+              "RelativeToolTip": "ReportingSystem\\Models\\Report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:23:06.961Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

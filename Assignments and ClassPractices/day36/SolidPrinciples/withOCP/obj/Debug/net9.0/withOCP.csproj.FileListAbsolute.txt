@@ -1,0 +1,14 @@
+C:\Users\PC\Documents\SolidPrinciples\withOCP\bin\Debug\net9.0\withOCP.exe
+C:\Users\PC\Documents\SolidPrinciples\withOCP\bin\Debug\net9.0\withOCP.deps.json
+C:\Users\PC\Documents\SolidPrinciples\withOCP\bin\Debug\net9.0\withOCP.runtimeconfig.json
+C:\Users\PC\Documents\SolidPrinciples\withOCP\bin\Debug\net9.0\withOCP.dll
+C:\Users\PC\Documents\SolidPrinciples\withOCP\bin\Debug\net9.0\withOCP.pdb
+C:\Users\PC\Documents\SolidPrinciples\withOCP\obj\Debug\net9.0\withOCP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\SolidPrinciples\withOCP\obj\Debug\net9.0\withOCP.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\SolidPrinciples\withOCP\obj\Debug\net9.0\withOCP.AssemblyInfo.cs
+C:\Users\PC\Documents\SolidPrinciples\withOCP\obj\Debug\net9.0\withOCP.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\SolidPrinciples\withOCP\obj\Debug\net9.0\withOCP.dll
+C:\Users\PC\Documents\SolidPrinciples\withOCP\obj\Debug\net9.0\refint\withOCP.dll
+C:\Users\PC\Documents\SolidPrinciples\withOCP\obj\Debug\net9.0\withOCP.pdb
+C:\Users\PC\Documents\SolidPrinciples\withOCP\obj\Debug\net9.0\withOCP.genruntimeconfig.cache
+C:\Users\PC\Documents\SolidPrinciples\withOCP\obj\Debug\net9.0\ref\withOCP.dll

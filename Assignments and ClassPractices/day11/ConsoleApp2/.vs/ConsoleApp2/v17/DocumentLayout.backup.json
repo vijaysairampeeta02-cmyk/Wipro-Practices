@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\ConsoleApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42818608-0330-442A-8F56-CD186A2E5F8A}|ClassLibrary3\\ClassLibrary3.csproj|c:\\users\\pc\\source\\repos\\consoleapp2\\classlibrary3\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42818608-0330-442A-8F56-CD186A2E5F8A}|ClassLibrary3\\ClassLibrary3.csproj|solutionrelative:classlibrary3\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0D1CEC8-50D2-4F03-A95C-1FD48FB60C2A}|ClassLibrary1\\ClassLibrary1.csproj|c:\\users\\pc\\source\\repos\\consoleapp2\\classlibrary1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0D1CEC8-50D2-4F03-A95C-1FD48FB60C2A}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DC2440-728F-4F7F-96A4-2BC39BFAEF5E}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\pc\\source\\repos\\consoleapp2\\consoleapp2\\consoleapp3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DC2440-728F-4F7F-96A4-2BC39BFAEF5E}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\consoleapp3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ConsoleApp2\\ClassLibrary1\\Class1.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Class1.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ConsoleApp2\\ClassLibrary1\\Class1.cs",
+              "RelativeToolTip": "ClassLibrary1\\Class1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T10:35:17.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ConsoleApp2\\ClassLibrary3\\Class1.cs",
+              "RelativeDocumentMoniker": "ClassLibrary3\\Class1.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ConsoleApp2\\ClassLibrary3\\Class1.cs",
+              "RelativeToolTip": "ClassLibrary3\\Class1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T10:02:32.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsoleApp3.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ConsoleApp2\\ConsoleApp2\\ConsoleApp3.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\ConsoleApp3.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ConsoleApp2\\ConsoleApp2\\ConsoleApp3.cs",
+              "RelativeToolTip": "ConsoleApp2\\ConsoleApp3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:51:29.07Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

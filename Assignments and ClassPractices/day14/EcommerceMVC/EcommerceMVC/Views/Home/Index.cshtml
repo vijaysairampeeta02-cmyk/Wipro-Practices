@@ -1,0 +1,19 @@
+﻿@model List<EcommerceMVC.Models.Product>
+<h2>Welcome @Context.Session.GetString("username")</h2>
+<a href="/Cart">Go to Cart</a>
+<div style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px;">
+    @foreach (var item in Model)
+    {
+        <div style="border:1px solid #ccc; padding:10px; text-align:center;">
+            <img src="~/images/@item.Image" width="120" height="100" /><br />
+            <b>@item.Name</b><br />
+            Category: @item.Category <br />
+            Price: ₹@item.Price <br />
+            <form method="post" action="/Cart/AddToCart">
+                <input type="hidden" name="id" value="@item.Id" />
+                <input type="number" name="qty" value="1" min="1" />
+                <button type="submit">Buy</button>
+            </form>
+        </div>
+    }
+</div>

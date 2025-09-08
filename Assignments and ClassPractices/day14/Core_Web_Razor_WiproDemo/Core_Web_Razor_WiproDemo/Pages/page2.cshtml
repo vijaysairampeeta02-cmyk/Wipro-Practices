@@ -1,0 +1,73 @@
+﻿@page
+@model Core_Web_Razor_WiproDemo.Pages.page2Model
+@{
+}
+<h1> Razor Syntax demo	</h1>
+<h1> Inline Expression demo </h1>
+<h2> @DateTime.Now.ToShortDateString()</h2>
+
+<h1> Multiline expression </h1>
+@{
+	var date = DateTime.Now.ToShortDateString();
+	var message = "Hello World";
+}
+
+<h2>Today's date is : @date	</h2>
+<h3> @message	</h3>
+
+<hr />
+<h1> Display text from code block	</h1>
+@{
+	var date1 = DateTime.Now.ToShortDateString();
+	var message1 = "Hello World";
+	<text>Today's date is :</text> @date
+	<br />
+	@message
+}
+
+<h3> if condition	</h3>
+@{
+	int day = 1;
+	switch (day)
+	{
+		case 1:
+		      <h1>Today is Monday	</h1>
+			break;
+		case 2:
+		      <h1>Today is Tuesday	</h1>
+			break;
+		case 3:
+			<h1>Today is Wednesday	</h1>
+			break;
+		default:
+			<h1>	Today is not Monday, Tuesday or Wednesday </h1>
+			break;
+
+	}
+}
+@{
+	for (int i = 1; i<= 5; i++)
+	{
+		<h2>value of i is: @i	</h2>
+
+	}
+	var j = 10;
+	while (j < 20)
+	{
+		<p> Value of j is : @j	</p>
+		<p>Wipro</p>
+	}
+
+}
+
+@* Array *@
+@{
+	string[] names = { "john", "jane", "doe" };
+	<h2> Names in the array :	</h2>
+	<ul>
+		@foreach (var name in names)
+		{
+			<li>@name	</li>
+		}
+	</ul>
+}

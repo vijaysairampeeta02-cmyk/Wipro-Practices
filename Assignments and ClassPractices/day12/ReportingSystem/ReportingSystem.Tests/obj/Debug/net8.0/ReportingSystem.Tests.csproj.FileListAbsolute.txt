@@ -1,0 +1,5 @@
+C:\Users\PC\source\repos\ReportingSystem\ReportingSystem.Tests\obj\Debug\net8.0\ReportingSystem.Tests.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\ReportingSystem\ReportingSystem.Tests\obj\Debug\net8.0\ReportingSystem.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\ReportingSystem\ReportingSystem.Tests\obj\Debug\net8.0\ReportingSystem.Tests.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\ReportingSystem\ReportingSystem.Tests\obj\Debug\net8.0\ReportingSystem.Tests.AssemblyInfo.cs
+C:\Users\PC\source\repos\ReportingSystem\ReportingSystem.Tests\obj\Debug\net8.0\ReportingSystem.Tests.csproj.CoreCompileInputs.cache

@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\SecureApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FA7483B-494B-432B-B5A5-9D25B087AEB9}|SecureApp.Tests\\SecureApp.Tests.csproj|c:\\users\\pc\\source\\repos\\secureapp\\secureapp.tests\\secureapp.tests.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{3FA7483B-494B-432B-B5A5-9D25B087AEB9}|SecureApp.Tests\\SecureApp.Tests.csproj|solutionrelative:secureapp.tests\\secureapp.tests.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FA7483B-494B-432B-B5A5-9D25B087AEB9}|SecureApp.Tests\\SecureApp.Tests.csproj|c:\\users\\pc\\source\\repos\\secureapp\\secureapp.tests\\dataencryptiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FA7483B-494B-432B-B5A5-9D25B087AEB9}|SecureApp.Tests\\SecureApp.Tests.csproj|solutionrelative:secureapp.tests\\dataencryptiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FA7483B-494B-432B-B5A5-9D25B087AEB9}|SecureApp.Tests\\SecureApp.Tests.csproj|c:\\users\\pc\\source\\repos\\secureapp\\secureapp.tests\\usertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FA7483B-494B-432B-B5A5-9D25B087AEB9}|SecureApp.Tests\\SecureApp.Tests.csproj|solutionrelative:secureapp.tests\\usertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6147FFF5-9CEA-4CE5-A741-522A88FC25BC}|SecureApp\\SecureApp.csproj|c:\\users\\pc\\source\\repos\\secureapp\\secureapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6147FFF5-9CEA-4CE5-A741-522A88FC25BC}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6147FFF5-9CEA-4CE5-A741-522A88FC25BC}|SecureApp\\SecureApp.csproj|c:\\users\\pc\\source\\repos\\secureapp\\secureapp\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6147FFF5-9CEA-4CE5-A741-522A88FC25BC}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6147FFF5-9CEA-4CE5-A741-522A88FC25BC}|SecureApp\\SecureApp.csproj|c:\\users\\pc\\source\\repos\\secureapp\\secureapp\\dataencryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6147FFF5-9CEA-4CE5-A741-522A88FC25BC}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\dataencryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6147FFF5-9CEA-4CE5-A741-522A88FC25BC}|SecureApp\\SecureApp.csproj|c:\\users\\pc\\source\\repos\\secureapp\\secureapp\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6147FFF5-9CEA-4CE5-A741-522A88FC25BC}|SecureApp\\SecureApp.csproj|solutionrelative:secureapp\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SecureApp.Tests",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp.Tests\\SecureApp.Tests.csproj",
+              "RelativeDocumentMoniker": "SecureApp.Tests\\SecureApp.Tests.csproj",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp.Tests\\SecureApp.Tests.csproj",
+              "RelativeToolTip": "SecureApp.Tests\\SecureApp.Tests.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-29T16:23:49.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataEncryptionTests.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp.Tests\\DataEncryptionTests.cs",
+              "RelativeDocumentMoniker": "SecureApp.Tests\\DataEncryptionTests.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp.Tests\\DataEncryptionTests.cs",
+              "RelativeToolTip": "SecureApp.Tests\\DataEncryptionTests.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:17:17.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp\\Logger.cs",
+              "RelativeDocumentMoniker": "SecureApp\\Logger.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp\\Logger.cs",
+              "RelativeToolTip": "SecureApp\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:14:14.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataEncryption.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp\\DataEncryption.cs",
+              "RelativeDocumentMoniker": "SecureApp\\DataEncryption.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp\\DataEncryption.cs",
+              "RelativeToolTip": "SecureApp\\DataEncryption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:13:26.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp\\User.cs",
+              "RelativeDocumentMoniker": "SecureApp\\User.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp\\User.cs",
+              "RelativeToolTip": "SecureApp\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:11:59.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserTests.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp.Tests\\UserTests.cs",
+              "RelativeDocumentMoniker": "SecureApp.Tests\\UserTests.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp.Tests\\UserTests.cs",
+              "RelativeToolTip": "SecureApp.Tests\\UserTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:11:26.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp\\Program.cs",
+              "RelativeDocumentMoniker": "SecureApp\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\SecureApp\\SecureApp\\Program.cs",
+              "RelativeToolTip": "SecureApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T16:10:07.246Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

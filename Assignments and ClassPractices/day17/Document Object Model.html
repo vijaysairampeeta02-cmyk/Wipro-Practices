@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Example</title>
+</head>
+<body>
+
+  <h1 id="heading">Hello, DOM!</h1>
+  <button onclick="changeText()">Click Me</button>
+
+  <script>
+    function changeText() {
+      // Get the element by ID
+      const heading = document.getElementById("heading");
+
+      // Change its text
+      heading.textContent = "You clicked the button!";
+    }
+  </script>
+
+</body>
+</html>

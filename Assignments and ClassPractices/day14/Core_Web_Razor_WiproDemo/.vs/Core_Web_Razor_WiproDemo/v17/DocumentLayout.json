@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\Core_Web_Razor_WiproDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C9416F7-32AB-49C2-897E-9CA631A45F2E}|Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo.csproj|c:\\users\\pc\\source\\repos\\core_web_razor_wiprodemo\\core_web_razor_wiprodemo\\pages\\static_files_demo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C9416F7-32AB-49C2-897E-9CA631A45F2E}|Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo.csproj|solutionrelative:core_web_razor_wiprodemo\\pages\\static_files_demo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C9416F7-32AB-49C2-897E-9CA631A45F2E}|Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo.csproj|c:\\users\\pc\\source\\repos\\core_web_razor_wiprodemo\\core_web_razor_wiprodemo\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{7C9416F7-32AB-49C2-897E-9CA631A45F2E}|Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo.csproj|solutionrelative:core_web_razor_wiprodemo\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C9416F7-32AB-49C2-897E-9CA631A45F2E}|Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo.csproj|c:\\users\\pc\\source\\repos\\core_web_razor_wiprodemo\\core_web_razor_wiprodemo\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7C9416F7-32AB-49C2-897E-9CA631A45F2E}|Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo.csproj|solutionrelative:core_web_razor_wiprodemo\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "static_files_demo.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo\\Pages\\static_files_demo.cshtml",
+              "RelativeDocumentMoniker": "Core_Web_Razor_WiproDemo\\Pages\\static_files_demo.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo\\Pages\\static_files_demo.cshtml",
+              "RelativeToolTip": "Core_Web_Razor_WiproDemo\\Pages\\static_files_demo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T10:48:45.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "Core_Web_Razor_WiproDemo\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "Core_Web_Razor_WiproDemo\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-29T09:42:51.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Core_Web_Razor_WiproDemo\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Core_Web_Razor_WiproDemo\\Core_Web_Razor_WiproDemo\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Core_Web_Razor_WiproDemo\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-29T09:31:01.282Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

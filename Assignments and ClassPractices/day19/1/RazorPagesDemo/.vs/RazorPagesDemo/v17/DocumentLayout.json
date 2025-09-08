@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\RazorPagesDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{883E8EFE-BC9D-42F4-9181-C8D78D498622}|RazorPagesDemo\\RazorPagesDemo.csproj|c:\\users\\pc\\source\\repos\\razorpagesdemo\\razorpagesdemo\\pages\\add.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{883E8EFE-BC9D-42F4-9181-C8D78D498622}|RazorPagesDemo\\RazorPagesDemo.csproj|solutionrelative:razorpagesdemo\\pages\\add.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883E8EFE-BC9D-42F4-9181-C8D78D498622}|RazorPagesDemo\\RazorPagesDemo.csproj|c:\\users\\pc\\source\\repos\\razorpagesdemo\\razorpagesdemo\\pages\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{883E8EFE-BC9D-42F4-9181-C8D78D498622}|RazorPagesDemo\\RazorPagesDemo.csproj|solutionrelative:razorpagesdemo\\pages\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883E8EFE-BC9D-42F4-9181-C8D78D498622}|RazorPagesDemo\\RazorPagesDemo.csproj|c:\\users\\pc\\source\\repos\\razorpagesdemo\\razorpagesdemo\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{883E8EFE-BC9D-42F4-9181-C8D78D498622}|RazorPagesDemo\\RazorPagesDemo.csproj|solutionrelative:razorpagesdemo\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{883E8EFE-BC9D-42F4-9181-C8D78D498622}|RazorPagesDemo\\RazorPagesDemo.csproj|c:\\users\\pc\\source\\repos\\razorpagesdemo\\razorpagesdemo\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{883E8EFE-BC9D-42F4-9181-C8D78D498622}|RazorPagesDemo\\RazorPagesDemo.csproj|solutionrelative:razorpagesdemo\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Add.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\RazorPagesDemo\\RazorPagesDemo\\Pages\\Add.cshtml.cs",
+              "RelativeDocumentMoniker": "RazorPagesDemo\\Pages\\Add.cshtml.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\RazorPagesDemo\\RazorPagesDemo\\Pages\\Add.cshtml.cs",
+              "RelativeToolTip": "RazorPagesDemo\\Pages\\Add.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T13:32:06.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\RazorPagesDemo\\RazorPagesDemo\\Pages\\Add.cshtml",
+              "RelativeDocumentMoniker": "RazorPagesDemo\\Pages\\Add.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\RazorPagesDemo\\RazorPagesDemo\\Pages\\Add.cshtml",
+              "RelativeToolTip": "RazorPagesDemo\\Pages\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T13:31:39.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\RazorPagesDemo\\RazorPagesDemo\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "RazorPagesDemo\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\RazorPagesDemo\\RazorPagesDemo\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "RazorPagesDemo\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T13:29:38.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\RazorPagesDemo\\RazorPagesDemo\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "RazorPagesDemo\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\RazorPagesDemo\\RazorPagesDemo\\Pages\\Index.cshtml",
+              "RelativeToolTip": "RazorPagesDemo\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T13:28:53.05Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

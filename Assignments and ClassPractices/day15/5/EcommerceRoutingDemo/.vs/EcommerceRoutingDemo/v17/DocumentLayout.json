@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\EcommerceRoutingDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A38F9FC6-4B42-4CAD-ADD2-82A20949B73D}|EcommerceRoutingDemo\\EcommerceRoutingDemo.csproj|c:\\users\\pc\\source\\repos\\ecommerceroutingdemo\\ecommerceroutingdemo\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38F9FC6-4B42-4CAD-ADD2-82A20949B73D}|EcommerceRoutingDemo\\EcommerceRoutingDemo.csproj|solutionrelative:ecommerceroutingdemo\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38F9FC6-4B42-4CAD-ADD2-82A20949B73D}|EcommerceRoutingDemo\\EcommerceRoutingDemo.csproj|c:\\users\\pc\\source\\repos\\ecommerceroutingdemo\\ecommerceroutingdemo\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38F9FC6-4B42-4CAD-ADD2-82A20949B73D}|EcommerceRoutingDemo\\EcommerceRoutingDemo.csproj|solutionrelative:ecommerceroutingdemo\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38F9FC6-4B42-4CAD-ADD2-82A20949B73D}|EcommerceRoutingDemo\\EcommerceRoutingDemo.csproj|c:\\users\\pc\\source\\repos\\ecommerceroutingdemo\\ecommerceroutingdemo\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38F9FC6-4B42-4CAD-ADD2-82A20949B73D}|EcommerceRoutingDemo\\EcommerceRoutingDemo.csproj|solutionrelative:ecommerceroutingdemo\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38F9FC6-4B42-4CAD-ADD2-82A20949B73D}|EcommerceRoutingDemo\\EcommerceRoutingDemo.csproj|c:\\users\\pc\\source\\repos\\ecommerceroutingdemo\\ecommerceroutingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38F9FC6-4B42-4CAD-ADD2-82A20949B73D}|EcommerceRoutingDemo\\EcommerceRoutingDemo.csproj|solutionrelative:ecommerceroutingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\EcommerceRoutingDemo\\EcommerceRoutingDemo\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "EcommerceRoutingDemo\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\EcommerceRoutingDemo\\EcommerceRoutingDemo\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "EcommerceRoutingDemo\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:35:41.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\EcommerceRoutingDemo\\EcommerceRoutingDemo\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "EcommerceRoutingDemo\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\EcommerceRoutingDemo\\EcommerceRoutingDemo\\Controllers\\CartController.cs",
+              "RelativeToolTip": "EcommerceRoutingDemo\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:35:17.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\EcommerceRoutingDemo\\EcommerceRoutingDemo\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "EcommerceRoutingDemo\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\EcommerceRoutingDemo\\EcommerceRoutingDemo\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "EcommerceRoutingDemo\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:34:47.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\EcommerceRoutingDemo\\EcommerceRoutingDemo\\Program.cs",
+              "RelativeDocumentMoniker": "EcommerceRoutingDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\EcommerceRoutingDemo\\EcommerceRoutingDemo\\Program.cs",
+              "RelativeToolTip": "EcommerceRoutingDemo\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:33:14.837Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

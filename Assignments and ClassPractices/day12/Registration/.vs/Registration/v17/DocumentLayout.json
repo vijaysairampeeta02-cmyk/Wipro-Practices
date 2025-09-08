@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\Registration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AE950A-BA51-4536-92A5-14876E55316B}|Registration\\Registration.csproj|c:\\users\\pc\\source\\repos\\registration\\registration\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0AE950A-BA51-4536-92A5-14876E55316B}|Registration\\Registration.csproj|solutionrelative:registration\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AE950A-BA51-4536-92A5-14876E55316B}|Registration\\Registration.csproj|c:\\users\\pc\\source\\repos\\registration\\registration\\views\\registration\\registrations_demo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0AE950A-BA51-4536-92A5-14876E55316B}|Registration\\Registration.csproj|solutionrelative:registration\\views\\registration\\registrations_demo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AE950A-BA51-4536-92A5-14876E55316B}|Registration\\Registration.csproj|c:\\users\\pc\\source\\repos\\registration\\registration\\models\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0AE950A-BA51-4536-92A5-14876E55316B}|Registration\\Registration.csproj|solutionrelative:registration\\models\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AE950A-BA51-4536-92A5-14876E55316B}|Registration\\Registration.csproj|c:\\users\\pc\\source\\repos\\registration\\registration\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0AE950A-BA51-4536-92A5-14876E55316B}|Registration\\Registration.csproj|solutionrelative:registration\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Registration\\Registration\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Registration\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Registration\\Registration\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Registration\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T06:08:37.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "registrations_demo.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Registration\\Registration\\Views\\Registration\\registrations_demo.cshtml",
+              "RelativeDocumentMoniker": "Registration\\Views\\Registration\\registrations_demo.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Registration\\Registration\\Views\\Registration\\registrations_demo.cshtml",
+              "RelativeToolTip": "Registration\\Views\\Registration\\registrations_demo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:48:55.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Registration\\Registration\\Models\\Registration.cs",
+              "RelativeDocumentMoniker": "Registration\\Models\\Registration.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Registration\\Registration\\Models\\Registration.cs",
+              "RelativeToolTip": "Registration\\Models\\Registration.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:29:23.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Registration\\Registration\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "Registration\\Controllers\\RegistrationController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Registration\\Registration\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "Registration\\Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:27:14.738Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
